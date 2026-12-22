@@ -29,7 +29,7 @@ INTRACRANIAL_MODEL_WEIGHTS_PATH = os.path.join('model', 'EFB1_WB.pth') # Path to
 app = Flask(__name__, static_folder='static')
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['OUTPUT_FOLDER'] = OUTPUT_FOLDER
-app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024  # 50 MB max upload size
+app.config['MAX_CONTENT_LENGTH'] = 100 * 1024 * 1024  # 100 MB max upload size
 app.secret_key = 'super-secret-key' # Change this for production
 
 # Create directories if they don't exist
